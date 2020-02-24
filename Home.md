@@ -2,8 +2,13 @@ Welcome to the CS401_Project1 wiki!
 # CS401_Project1
 
 Section A: Description- give a detailed description of how your system works including:
-<br>A.1)State of System: a description of what parts are or are not working ---give details. If your system is NOT working and you do not show screenshots of how it is failing and show you have through screen shots tried to insert breakpoints and done debugging you will have points taken off.
-<br>A.2)List of Classes: with brief desciption of purpose, discuss any data structures/algorithms used their efficiency in relation to the main operations of our menu - loading, addition, removal, find, listing, saving. Use O(n) terminonlogy where n is the number of entries.
+<br>A.1)State of System: All parts are working. 
+
+<br>A.2)List of Classes: 
+* AddressBookApplication class - main program that calls the menu
+* AddressBook class - holds methods that are used in the menu class. The user can select which method to use like add, load, remove, find, list. 
+* AddressEntry class - contains variables, get and set methods, overriding the compareTo to sort by last name.
+* Menu - prints a menu for the user to select what to do.
 
 Section B: JavaDoc URL: I was not able to do this correctly. Here is an image that I did generate a JavaDoc, but I wasn't able to complete the server part.
 ![](https://github.com/jessicaasuncion/CS401/blob/master/javadoc.png)
@@ -34,7 +39,7 @@ Place screenshots of each find here.
 ![](https://github.com/jessicaasuncion/CS401/blob/master/D4_b.png)
 
 Section E: Commit Hisotry Screen shos showing the GitHub repository commits, Show Code tree
-https://github.com/jessicaasuncion/CS401/blob/master/commit_history.png
+![](https://github.com/jessicaasuncion/CS401/blob/master/commit_history.png)
 
 Section F: Demonstrate ProjectCreate YouTUBE video and give link in this section!
 https://www.youtube.com/watch?v=5WKuDm3GzbE&feature=youtu.be
