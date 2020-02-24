@@ -12,6 +12,7 @@ Section C: UML/Design: contains the following
 
 Section D: Working Screenshots: screenshots showing your Java Application working (capture screen dumps into a word document) for the following cases:
 <br>D.1) Work Instance 1: Read in entries from database followed by listing. The database must contain a minimum of 5 addresses. Place screenshots of database table and output shown in GUI of program here.
+![D1a](https://github.com/jessicaasuncion/CS401/blob/master/D1_a.png)
 <br>D.2) Work Instance 2: immediately following D.1 do an addition of new AddressEntry object followed by a listing
 Show result in ADRESSBOOKENTRY database table.
 Place screenshots of UPDATED (has a new entry) database table AND output shown in GUI of program here.
@@ -22,4 +23,4 @@ Place screenshots of each find here.
 
 Section E: Commit Hisotry Screen shos showing the GitHub repository commits, Show Code tree
 
-Section F: Demonstrate ProjectCreate YouTUBE video and give link in this section![](D1_a.png)
+Section F: Demonstrate ProjectCreate YouTUBE video and give link in this section!
