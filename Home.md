@@ -2,7 +2,7 @@ Welcome to the CS401_Project1 wiki!
 # CS401_Project1
 
 Section A: Description- give a detailed description of how your system works including:
-<br>A.1)State of System: All parts are working. 
+<br>A.1)State of System: All parts are working. However, it does not have input checking for phone number or email. 
 
 <br>A.2)List of Classes: 
 * AddressBookApplication class - main program that calls the menu
